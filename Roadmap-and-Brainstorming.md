@@ -6,6 +6,9 @@ The following are considered basic features for the website to be shareable with
 - Github button
 - Hackernews support
 - Reddit application token instead of username/password
+- Remove posts that have count of 0
+- travis CI integration
+- website icon
 
 
 # Other #

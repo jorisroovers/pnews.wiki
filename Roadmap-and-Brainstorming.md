@@ -15,4 +15,5 @@ The following are considered basic features for the website to be shareable with
 - reddit comments
 - link preview
 - more pnews-poller unit tests
-- 
+- Use browserify or webpack for ReactJS inclusion
+- Switch to Sass for foundation

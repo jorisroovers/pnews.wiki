@@ -11,8 +11,8 @@ The following are considered basic features for the website to be shareable with
 - ~~website icon~~
 - reddit/hn deduplication
 - clean fetched input before storing in DB
-- log timestamps
-
+- ~~log timestamps~~
+- top stories cache
 
 # Other #
 - reddit comments

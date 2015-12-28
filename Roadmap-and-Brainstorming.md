@@ -13,6 +13,8 @@ The following are considered basic features for the website to be shareable with
 - clean fetched input before storing in DB
 - ~~log timestamps~~
 - top stories cache
+- logrotate
+- timeout on long running requests 
 
 # Other #
 - reddit comments

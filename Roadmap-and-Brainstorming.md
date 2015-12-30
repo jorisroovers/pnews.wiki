@@ -22,3 +22,5 @@ The following are considered basic features for the website to be shareable with
 - more pnews-poller unit tests
 - Use browserify or webpack for ReactJS inclusion
 - Switch to Sass for foundation
+- Serverspec/[testinfra](http://testinfra.readthedocs.org/en/latest/)/
+  [envassert](https://pypi.python.org/pypi/envassert)
